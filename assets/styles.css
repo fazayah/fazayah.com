@@ -157,9 +157,10 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.25rem); font-weight: 700; }
   font-size: 0.875rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap;
 }
 .level { padding: 0.1rem 0.6rem; border-radius: 999px; font-weight: 600; color: var(--ink); border: 1.5px solid var(--ink); }
-.level[data-level="beginner"] { background: var(--surface); }
-.level[data-level="intermediate"] { background: var(--accent-soft); border-color: var(--accent); }
-.level[data-level="advanced"] { background: var(--ink); color: var(--paper); }
+.level[data-level="beginner"], .level[data-level="bsc"] { background: var(--surface); }
+.level[data-level="intermediate"], .level[data-level="msc"] { background: var(--accent-soft); border-color: var(--accent); }
+.level[data-level="advanced"], .level[data-level="phd"] { background: var(--ink); color: var(--paper); }
+.level[data-level="exam"] { background: var(--mark); border-color: var(--mark); color: var(--mark-ink); }
 .chev { width: 0.6rem; height: 0.6rem; margin-top: 0.55rem; border-inline-end: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); }
 .course[open] .chev { transform: rotate(-135deg); margin-top: 0.8rem; }
 

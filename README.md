@@ -3,7 +3,8 @@
 Static site: course catalogs for two schools (mechanical engineering and mineral engineering) in five languages (English, Arabic, Urdu, French, Spanish) with subscription prices. It can be installed as an app and opens offline. No build step; serve the folder.
 
 - `assets/data-ui.js`: languages, schools, plan prices, checkout links and all interface text.
-- `assets/data-mechanical.js`: the mechanical engineering courses and their English text. The other languages are in `assets/data-mechanical.<lang>.js`.
+- `assets/data-mechanical.js`: the BSc-level mechanical engineering courses and their English text. The other languages are in `assets/data-mechanical.<lang>.js`.
+- `assets/data-mechanical-grad.js`: the MSc-level, PhD-level and exam-preparation courses, with the other languages in `assets/data-mechanical-grad.<lang>.js`. Each course names its `program`.
 - `assets/data-courses.js`: the mineral engineering courses, in every language.
 - `assets/app.js`, `assets/styles.css`: rendering and styles.
 - `manifest.webmanifest`, `sw.js`, `assets/icon*`: the installable app.

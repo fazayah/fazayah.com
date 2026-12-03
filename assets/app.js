@@ -12,6 +12,23 @@
   });
   D.mechanical.forEach(function (c) { c.program = c.program || D.programs[0]; });
   function courses() { return catalogs[state.school]; }
+  /* Lessons that are actually written for a course (assets/lessons.js). */
+  function written(c) { return ((D.lessons || {})[c.code] || []).length; }
+  var READ = { en: "Read the lesson", ar: "اقرأ الدرس", ur: "سبق پڑھیں", fr: "Lire la leçon", es: "Leer la lección" };
+  /* A module's lesson: explanation, key relation, worked example. A translation with no
+     key relation of its own shows the English one, left to right. */
+  function lesson(c, i) {
+    var en = ((D.lessons || {})[c.code] || [])[i];
+    if (!en) return "";
+    var tr = ((D["lessons_" + state.lang] || {})[c.code] || [])[i] || null;
+    var rtl = tr && langInfo(state.lang).dir === "rtl";
+    return '<details class="les"><summary>' + esc(READ[state.lang] || READ.en) + "</summary>" +
+      '<div lang="' + (tr ? state.lang : "en") + '" dir="' + (rtl ? "rtl" : "ltr") + '">' +
+        "<p>" + esc(tr ? tr[0] : en[0]) + "</p>" +
+        '<p class="lkey"' + (tr && !tr[1] ? ' lang="en" dir="ltr"' : "") + ">" + esc(tr && tr[1] ? tr[1] : en[1]) + "</p>" +
+        '<p class="lex">' + esc(tr ? tr[2] : en[2]) + "</p>" +
+      "</div></details>";
+  }
   /* The mechanical school is filtered by programme, the mineral school by level. */
   function byProgram() { return state.school === "mechanical"; }
   function group(c) { return byProgram() ? c.program : c.level; }
@@ -80,7 +97,7 @@
     });
 
     var modules = 0, lessons = 0;
-    courses().forEach(function (c) { modules += c.t.en.modules.length; lessons += c.lessons; });
+    courses().forEach(function (c) { modules += c.t.en.modules.length; lessons += written(c); });
     $("tally").innerHTML = [
       [courses().length, "n_courses"], [modules, "n_modules"], [lessons, "n_lessons"], [D.langs.length, "n_languages"]
     ].map(function (p) {
@@ -107,13 +124,13 @@
           '<span class="course-main"><span class="course-title">' + esc(x.title) + "</span>" +
           '<span class="course-summary">' + esc(x.summary) + "</span></span>" +
           '<span class="course-facts"><span class="level" data-level="' + group(c) + '">' + esc(t(group(c))) + "</span>" +
-          "<span>" + c.weeks + " " + esc(t("weeks")) + " · " + c.lessons + " " + esc(t("lessons")) + (c.projects ? " · " + c.projects + " " + esc(t("projects")) : "") + "</span></span>" +
+          "<span>" + c.weeks + " " + esc(t("weeks")) + (written(c) ? " · " + written(c) + " " + esc(t("lessons")) : "") + (c.projects ? " · " + c.projects + " " + esc(t("projects")) : "") + "</span></span>" +
           '<span class="chev" aria-hidden="true"></span>' +
         "</summary>" +
         '<div class="course-body">' +
           '<div><p class="label">' + esc(t("syllabus")) + '</p><ol class="modules">' +
-            x.modules.map(function (m) {
-              return "<li><div><strong>" + esc(m[0]) + "</strong><span>" + esc(m[1]) + "</span></div></li>";
+            x.modules.map(function (m, i) {
+              return "<li><div><strong>" + esc(m[0]) + "</strong><span>" + esc(m[1]) + "</span>" + lesson(c, i) + "</div></li>";
             }).join("") + "</ol></div>" +
           '<div class="course-side">' +
             '<div><p class="label">' + esc(t("prereq")) + "</p><p>" + esc(x.prereq) + "</p></div>" +

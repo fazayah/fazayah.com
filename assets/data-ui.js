@@ -13,6 +13,9 @@ window.FAZAYAH = {
   /* Schools, in the order they are offered. The first one is shown by default. */
   schools: ["mechanical", "mineral"],
 
+  /* Programmes of the mechanical school, in filter order. A course without one is BSc level. */
+  programs: ["bsc", "msc", "phd", "exam"],
+
   plans: [
     { id: "free", monthly: 0, yearly: 0, checkout: "" },
     { id: "pro", monthly: 19, yearly: 190, checkout: "", featured: true },
@@ -23,9 +26,10 @@ window.FAZAYAH = {
     en: {
       nav_courses: "Courses", nav_pricing: "Prices", nav_faq: "FAQ", nav_weather: "Weather", nav_nuclear: "Nuclear guide", lang_label: "Language",
       school_label: "School", school_mechanical: "Mechanical Engineering", school_mineral: "Mineral Engineering",
+      prog_label: "Programme", bsc: "BSc level", msc: "MSc level", phd: "PhD level", exam: "Exam preparation",
       hero_eyebrow_mechanical: "Fazayah School of Mechanical Engineering",
-      hero_title_mechanical: "Learn mechanical engineering, taught in your language.",
-      hero_body_mechanical: "Fourteen complete courses, from statics and engineering drawing to machine design, simulation, robotics and energy systems. Every lesson, exercise and project brief is available in five languages.",
+      hero_title_mechanical: "Mechanical engineering from BSc to PhD level, taught in your language.",
+      hero_body_mechanical: "University-level courses at BSc, MSc and PhD level, from statics and engineering drawing to continuum mechanics, turbulence and doctoral research, plus preparation for competitive engineering exams. Every lesson, exercise and project brief is available in five languages.",
       hero_eyebrow_mineral: "Fazayah School of Mineral Engineering",
       hero_title_mineral: "Learn mineral engineering, taught in your language.",
       hero_body_mineral: "Nine complete courses, from ore and mineral basics to plant design, mine economics and sustainable operations. Every lesson, exercise and project brief is available in five languages.",
@@ -53,6 +57,8 @@ window.FAZAYAH = {
       usd_note: "Prices in US dollars.",
       faq_title: "Common questions",
       faq: [
+        ["Does Fazayah award degrees?", "No. The courses follow university curricula at BSc, MSc and PhD level and you receive a certificate of completion for each one, but Fazayah is not a university and the certificates are not accredited degrees."],
+        ["Which exams do the preparation courses cover?", "The syllabus areas shared by competitive mechanical engineering exams such as GATE Mechanical and the FE and PE Mechanical exams, and by graduate admission tests. Check the official syllabus of your own exam; Fazayah is not affiliated with any exam body."],
         ["Which languages are the courses in?", "English, Arabic, Urdu, French and Spanish. You can switch language at any time from the top of the page."],
         ["Do I need experience?", "No industry experience. The 101 course in each school starts from school-level science and maths, and every course lists what you should know before you begin."],
         ["How are the courses kept current?", "We review each course every quarter against current industry practice and standards, and show the date of the last review in the catalog."],
@@ -64,9 +70,10 @@ window.FAZAYAH = {
     ar: {
       nav_courses: "الدورات", nav_pricing: "الأسعار", nav_faq: "الأسئلة الشائعة", nav_weather: "الطقس", nav_nuclear: "دليل الهندسة النووية", lang_label: "اللغة",
       school_label: "المدرسة", school_mechanical: "الهندسة الميكانيكية", school_mineral: "هندسة التعدين والمعادن",
+      prog_label: "البرنامج", bsc: "مستوى البكالوريوس", msc: "مستوى الماجستير", phd: "مستوى الدكتوراه", exam: "التحضير للاختبارات",
       hero_eyebrow_mechanical: "مدرسة Fazayah للهندسة الميكانيكية",
-      hero_title_mechanical: "تعلّم الهندسة الميكانيكية بلغتك.",
-      hero_body_mechanical: "أربع عشرة دورة كاملة، من الاستاتيكا والرسم الهندسي إلى تصميم الآلات والمحاكاة والروبوتات وأنظمة الطاقة. كل درس وتمرين ومشروع متاح بخمس لغات.",
+      hero_title_mechanical: "الهندسة الميكانيكية من البكالوريوس إلى الدكتوراه، بلغتك.",
+      hero_body_mechanical: "دورات بمستوى جامعي للبكالوريوس والماجستير والدكتوراه، من الاستاتيكا والرسم الهندسي إلى ميكانيكا الأوساط المتصلة والاضطراب والبحث في مرحلة الدكتوراه، مع التحضير للاختبارات التنافسية في الهندسة. كل درس وتمرين ومشروع متاح بخمس لغات.",
       hero_eyebrow_mineral: "مدرسة Fazayah لهندسة التعدين والمعادن",
       hero_title_mineral: "تعلّم هندسة التعدين والمعادن بلغتك.",
       hero_body_mineral: "تسع دورات كاملة، من أساسيات الخامات والمعادن إلى تصميم المصانع واقتصاديات المناجم والتشغيل المستدام. كل درس وتمرين ومشروع متاح بخمس لغات.",
@@ -94,6 +101,8 @@ window.FAZAYAH = {
       usd_note: "الأسعار بالدولار الأمريكي.",
       faq_title: "أسئلة شائعة",
       faq: [
+        ["هل تمنح Fazayah شهادات جامعية؟", "لا. تتبع الدورات المناهج الجامعية لمستويات البكالوريوس والماجستير والدكتوراه، وتحصل على شهادة إتمام لكل دورة، لكن Fazayah ليست جامعة وشهاداتها ليست درجات علمية معتمدة."],
+        ["ما الاختبارات التي تغطيها دورات التحضير؟", "تغطي موضوعات المنهج المشتركة بين الاختبارات التنافسية في الهندسة الميكانيكية مثل GATE Mechanical واختبارَي FE و PE Mechanical، واختبارات القبول في الدراسات العليا. راجع المنهج الرسمي لاختبارك؛ Fazayah غير تابعة لأي جهة منظِّمة للاختبارات."],
         ["بأي لغات تتوفر الدورات؟", "بالإنجليزية والعربية والأردية والفرنسية والإسبانية. يمكنك تبديل اللغة في أي وقت من أعلى الصفحة."],
         ["هل أحتاج إلى خبرة سابقة؟", "لا تحتاج إلى خبرة في الصناعة. تبدأ دورة 101 في كل مدرسة من علوم ورياضيات المرحلة الثانوية، وكل دورة تذكر ما ينبغي أن تعرفه قبل البدء."],
         ["كيف تبقى الدورات محدَّثة؟", "نراجع كل دورة كل ثلاثة أشهر وفق الممارسات والمعايير الحالية في الصناعة، ونعرض تاريخ آخر مراجعة في دليل الدورات."],
@@ -105,9 +114,10 @@ window.FAZAYAH = {
     ur: {
       nav_courses: "کورسز", nav_pricing: "قیمتیں", nav_faq: "عمومی سوالات", nav_weather: "موسم", nav_nuclear: "نیوکلیئر گائیڈ", lang_label: "زبان",
       school_label: "اسکول", school_mechanical: "مکینیکل انجینئرنگ", school_mineral: "معدنی انجینئرنگ",
+      prog_label: "پروگرام", bsc: "BSc سطح", msc: "MSc سطح", phd: "PhD سطح", exam: "امتحان کی تیاری",
       hero_eyebrow_mechanical: "Fazayah اسکول برائے مکینیکل انجینئرنگ",
-      hero_title_mechanical: "مکینیکل انجینئرنگ اپنی زبان میں سیکھیں۔",
-      hero_body_mechanical: "چودہ مکمل کورسز، اسٹیٹکس اور انجینئرنگ ڈرائنگ سے لے کر مشین ڈیزائن، سمولیشن، روبوٹکس اور توانائی کے نظاموں تک۔ ہر سبق، مشق اور پروجیکٹ پانچ زبانوں میں دستیاب ہے۔",
+      hero_title_mechanical: "مکینیکل انجینئرنگ، BSc سے PhD کی سطح تک، اپنی زبان میں۔",
+      hero_body_mechanical: "BSc، MSc اور PhD سطح کے یونیورسٹی معیار کے کورسز، اسٹیٹکس اور انجینئرنگ ڈرائنگ سے لے کر کنٹینیوم میکینکس، ٹربیولنس اور ڈاکٹریٹ کی تحقیق تک، ساتھ ہی انجینئرنگ کے مسابقتی امتحانات کی تیاری۔ ہر سبق، مشق اور پروجیکٹ پانچ زبانوں میں دستیاب ہے۔",
       hero_eyebrow_mineral: "Fazayah اسکول برائے معدنی انجینئرنگ",
       hero_title_mineral: "معدنی انجینئرنگ اپنی زبان میں سیکھیں۔",
       hero_body_mineral: "نو مکمل کورسز، کچ دھات اور معدنیات کی بنیادی باتوں سے لے کر پلانٹ ڈیزائن، کان کی معاشیات اور پائیدار آپریشنز تک۔ ہر سبق، مشق اور پروجیکٹ پانچ زبانوں میں دستیاب ہے۔",
@@ -135,6 +145,8 @@ window.FAZAYAH = {
       usd_note: "قیمتیں امریکی ڈالر میں ہیں۔",
       faq_title: "عمومی سوالات",
       faq: [
+        ["کیا Fazayah ڈگریاں دیتا ہے؟", "نہیں۔ کورسز BSc، MSc اور PhD سطح کے یونیورسٹی نصاب کے مطابق ہیں اور ہر کورس پر آپ کو تکمیل کا سرٹیفکیٹ ملتا ہے، لیکن Fazayah یونیورسٹی نہیں ہے اور یہ سرٹیفکیٹ منظور شدہ ڈگریاں نہیں ہیں۔"],
+        ["تیاری کے کورسز کن امتحانات کے لیے ہیں؟", "یہ نصاب کے وہ حصے پڑھاتے ہیں جو مکینیکل انجینئرنگ کے مسابقتی امتحانات، جیسے GATE Mechanical اور FE اور PE Mechanical، اور گریجویٹ داخلہ ٹیسٹوں میں مشترک ہیں۔ اپنے امتحان کا سرکاری نصاب ضرور دیکھیں؛ Fazayah کسی امتحانی ادارے سے وابستہ نہیں۔"],
         ["کورسز کن زبانوں میں ہیں؟", "انگریزی، عربی، اردو، فرانسیسی اور ہسپانوی میں۔ آپ صفحے کے اوپر سے کسی بھی وقت زبان بدل سکتے ہیں۔"],
         ["کیا پہلے سے تجربہ ضروری ہے؟", "صنعتی تجربہ ضروری نہیں۔ ہر اسکول کا 101 کورس اسکول کی سطح کی سائنس اور ریاضی سے شروع ہوتا ہے، اور ہر کورس بتاتا ہے کہ شروع کرنے سے پہلے آپ کو کیا آنا چاہیے۔"],
         ["کورسز کو تازہ کیسے رکھا جاتا ہے؟", "ہم ہر تین ماہ بعد ہر کورس کا صنعت کے موجودہ طریقوں اور معیارات کے مطابق جائزہ لیتے ہیں، اور آخری جائزے کی تاریخ کیٹلاگ میں دکھاتے ہیں۔"],
@@ -146,9 +158,10 @@ window.FAZAYAH = {
     fr: {
       nav_courses: "Cours", nav_pricing: "Tarifs", nav_faq: "FAQ", nav_weather: "Météo", nav_nuclear: "Guide nucléaire", lang_label: "Langue",
       school_label: "École", school_mechanical: "Génie mécanique", school_mineral: "Génie minéral",
+      prog_label: "Programme", bsc: "Niveau licence (BSc)", msc: "Niveau master (MSc)", phd: "Niveau doctorat (PhD)", exam: "Préparation aux concours",
       hero_eyebrow_mechanical: "École de génie mécanique Fazayah",
-      hero_title_mechanical: "Apprenez le génie mécanique, dans votre langue.",
-      hero_body_mechanical: "Quatorze cours complets, de la statique et du dessin technique jusqu'à la conception de machines, la simulation, la robotique et les systèmes énergétiques. Chaque leçon, exercice et projet est disponible en cinq langues.",
+      hero_title_mechanical: "Le génie mécanique de la licence au doctorat, dans votre langue.",
+      hero_body_mechanical: "Des cours de niveau universitaire, de la licence au doctorat : de la statique et du dessin technique jusqu'à la mécanique des milieux continus, la turbulence et la recherche doctorale, avec une préparation aux concours et examens d'ingénieur. Chaque leçon, exercice et projet est disponible en cinq langues.",
       hero_eyebrow_mineral: "École de génie minéral Fazayah",
       hero_title_mineral: "Apprenez le génie minéral, dans votre langue.",
       hero_body_mineral: "Neuf cours complets, des bases des minerais et des minéraux jusqu'à la conception d'usines, l'économie minière et l'exploitation durable. Chaque leçon, exercice et projet est disponible en cinq langues.",
@@ -176,6 +189,8 @@ window.FAZAYAH = {
       usd_note: "Prix en dollars américains.",
       faq_title: "Questions fréquentes",
       faq: [
+        ["Fazayah délivre-t-elle des diplômes ?", "Non. Les cours suivent les programmes universitaires de licence, de master et de doctorat et vous recevez un certificat de réussite pour chacun, mais Fazayah n'est pas une université et ces certificats ne sont pas des diplômes reconnus."],
+        ["Quels examens les cours de préparation couvrent-ils ?", "Les parties du programme communes aux concours et examens de génie mécanique tels que GATE Mechanical et les examens FE et PE Mechanical, ainsi qu'aux tests d'admission en master. Vérifiez le programme officiel de votre examen ; Fazayah n'est affiliée à aucun organisme d'examen."],
         ["Dans quelles langues sont les cours ?", "En anglais, arabe, ourdou, français et espagnol. Vous pouvez changer de langue à tout moment en haut de la page."],
         ["Faut-il de l'expérience ?", "Aucune expérience du secteur n'est requise. Le cours 101 de chaque école part des sciences et des mathématiques du lycée, et chaque cours indique ce qu'il faut savoir avant de commencer."],
         ["Comment les cours restent-ils à jour ?", "Nous révisons chaque cours tous les trimestres selon les pratiques et les normes actuelles du secteur, et la date de la dernière révision figure dans le catalogue."],
@@ -187,9 +202,10 @@ window.FAZAYAH = {
     es: {
       nav_courses: "Cursos", nav_pricing: "Precios", nav_faq: "Preguntas", nav_weather: "El tiempo", nav_nuclear: "Guía nuclear", lang_label: "Idioma",
       school_label: "Escuela", school_mechanical: "Ingeniería mecánica", school_mineral: "Ingeniería de minerales",
+      prog_label: "Programa", bsc: "Nivel de grado (BSc)", msc: "Nivel de máster (MSc)", phd: "Nivel de doctorado (PhD)", exam: "Preparación de exámenes",
       hero_eyebrow_mechanical: "Escuela de Ingeniería Mecánica Fazayah",
-      hero_title_mechanical: "Aprende ingeniería mecánica, en tu idioma.",
-      hero_body_mechanical: "Catorce cursos completos, desde la estática y el dibujo técnico hasta el diseño de máquinas, la simulación, la robótica y los sistemas de energía. Cada lección, ejercicio y proyecto está disponible en cinco idiomas.",
+      hero_title_mechanical: "Ingeniería mecánica del grado al doctorado, en tu idioma.",
+      hero_body_mechanical: "Cursos de nivel universitario de grado, máster y doctorado, desde la estática y el dibujo técnico hasta la mecánica de medios continuos, la turbulencia y la investigación doctoral, además de preparación para exámenes competitivos de ingeniería. Cada lección, ejercicio y proyecto está disponible en cinco idiomas.",
       hero_eyebrow_mineral: "Escuela de Ingeniería de Minerales Fazayah",
       hero_title_mineral: "Aprende ingeniería de minerales, en tu idioma.",
       hero_body_mineral: "Nueve cursos completos, desde los fundamentos de menas y minerales hasta el diseño de plantas, la economía minera y la operación sostenible. Cada lección, ejercicio y proyecto está disponible en cinco idiomas.",
@@ -217,6 +233,8 @@ window.FAZAYAH = {
       usd_note: "Precios en dólares estadounidenses.",
       faq_title: "Preguntas frecuentes",
       faq: [
+        ["¿Fazayah otorga títulos?", "No. Los cursos siguen los planes de estudio universitarios de grado, máster y doctorado y recibes un certificado de finalización por cada uno, pero Fazayah no es una universidad y esos certificados no son títulos oficiales."],
+        ["¿Qué exámenes cubren los cursos de preparación?", "Las partes del temario comunes a los exámenes competitivos de ingeniería mecánica, como GATE Mechanical y los exámenes FE y PE Mechanical, y a las pruebas de admisión de posgrado. Consulta el temario oficial de tu examen; Fazayah no está afiliada a ningún organismo examinador."],
         ["¿En qué idiomas están los cursos?", "En inglés, árabe, urdu, francés y español. Puedes cambiar de idioma en cualquier momento desde la parte superior de la página."],
         ["¿Necesito experiencia?", "No hace falta experiencia en el sector. El curso 101 de cada escuela parte de las ciencias y las matemáticas de secundaria, y cada curso indica lo que conviene saber antes de empezar."],
         ["¿Cómo se mantienen al día los cursos?", "Revisamos cada curso cada trimestre según las prácticas y normas actuales del sector, y mostramos la fecha de la última revisión en el catálogo."],

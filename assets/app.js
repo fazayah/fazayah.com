@@ -10,7 +10,11 @@
       if (D.mechanicalText[code][c.code]) c.t[code] = D.mechanicalText[code][c.code];
     });
   });
+  D.mechanical.forEach(function (c) { c.program = c.program || D.programs[0]; });
   function courses() { return catalogs[state.school]; }
+  /* The mechanical school is filtered by programme, the mineral school by level. */
+  function byProgram() { return state.school === "mechanical"; }
+  function group(c) { return byProgram() ? c.program : c.level; }
   var $ = function (id) { return document.getElementById(id); };
 
   function t(key) {
@@ -86,15 +90,15 @@
 
   function renderFilter() {
     $("level-filter").innerHTML =
-      '<span class="eyebrow seg-label">' + esc(t("filter_label")) + "</span>" +
-      ["all", "beginner", "intermediate", "advanced"].map(function (lv) {
+      '<span class="eyebrow seg-label">' + esc(t(byProgram() ? "prog_label" : "filter_label")) + "</span>" +
+      ["all"].concat(byProgram() ? D.programs : ["beginner", "intermediate", "advanced"]).map(function (lv) {
         return '<button type="button" data-level="' + lv + '" aria-pressed="' + (state.level === lv) + '">' + esc(t(lv)) + "</button>";
       }).join("");
   }
 
   function renderCourses() {
     $("catalog").innerHTML = courses().filter(function (c) {
-      return state.level === "all" || c.level === state.level;
+      return state.level === "all" || group(c) === state.level;
     }).map(function (c) {
       var x = c.t[state.lang] || c.t.en;
       return '<details class="course" data-code="' + c.code + '"' + (state.open[c.code] ? " open" : "") + ">" +
@@ -102,8 +106,8 @@
           '<span class="course-code" dir="ltr">' + c.code + "</span>" +
           '<span class="course-main"><span class="course-title">' + esc(x.title) + "</span>" +
           '<span class="course-summary">' + esc(x.summary) + "</span></span>" +
-          '<span class="course-facts"><span class="level" data-level="' + c.level + '">' + esc(t(c.level)) + "</span>" +
-          "<span>" + c.weeks + " " + esc(t("weeks")) + " · " + c.lessons + " " + esc(t("lessons")) + " · " + c.projects + " " + esc(t("projects")) + "</span></span>" +
+          '<span class="course-facts"><span class="level" data-level="' + group(c) + '">' + esc(t(group(c))) + "</span>" +
+          "<span>" + c.weeks + " " + esc(t("weeks")) + " · " + c.lessons + " " + esc(t("lessons")) + (c.projects ? " · " + c.projects + " " + esc(t("projects")) : "") + "</span></span>" +
           '<span class="chev" aria-hidden="true"></span>' +
         "</summary>" +
         '<div class="course-body">' +

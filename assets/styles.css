@@ -221,3 +221,11 @@ h2 { font-size: clamp(1.6rem, 3.2vw, 2.25rem); font-weight: 700; }
 @media (prefers-reduced-motion: no-preference) {
   .chev { transition: transform 0.15s ease; }
 }
+
+/* Written lessons inside each module */
+.les { margin-top: 0.5rem; }
+.les > summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: 0.35rem 0; }
+.les > div { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.4rem 0 0.6rem; text-align: start; }
+.les p { line-height: 1.65; }
+.les .lkey { font-family: var(--font-mono); font-size: 0.95rem; background: var(--accent-soft); padding: 0.6rem 0.75rem; border-radius: 6px; overflow-x: auto; text-align: start; }
+.les .lex { border-inline-start: 3px solid var(--mark); padding-inline-start: 0.75rem; }

@@ -6,6 +6,7 @@ Static site: course catalogs for two schools (mechanical engineering and mineral
 - `assets/data-mechanical.js`: the BSc-level mechanical engineering courses and their English text. The other languages are in `assets/data-mechanical.<lang>.js`.
 - `assets/data-mechanical-grad.js`: the MSc-level, PhD-level and exam-preparation courses, with the other languages in `assets/data-mechanical-grad.<lang>.js`. Each course names its `program`.
 - `assets/data-courses.js`: the mineral engineering courses, in every language.
+- `assets/lessons.js`: the written lessons, one per module, keyed by course code: explanation, key relation, worked example. `lessons` is English; `lessons_<lang>` holds the other languages. The lesson counts on the page are counted from this file, and a course without an entry shows its syllabus only.
 - `assets/app.js`, `assets/styles.css`: rendering and styles.
 - `manifest.webmanifest`, `sw.js`, `assets/icon*`: the installable app.
 

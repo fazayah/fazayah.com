@@ -24,7 +24,7 @@ window.FAZAYAH = {
 
   ui: {
     en: {
-      nav_courses: "Courses", nav_pricing: "Prices", nav_faq: "FAQ", nav_weather: "Weather", nav_nuclear: "Nuclear guide", lang_label: "Language",
+      nav_courses: "Courses", nav_pricing: "Prices", nav_faq: "FAQ", nav_weather: "Weather", nav_nuclear: "Nuclear guide", nav_radiation: "Radiation protection", lang_label: "Language",
       school_label: "School", school_mechanical: "Mechanical Engineering", school_mineral: "Mineral Engineering",
       prog_label: "Programme", bsc: "BSc level", msc: "MSc level", phd: "PhD level", exam: "Exam preparation",
       hero_eyebrow_mechanical: "Fazayah School of Mechanical Engineering",
@@ -68,7 +68,7 @@ window.FAZAYAH = {
     },
 
     ar: {
-      nav_courses: "الدورات", nav_pricing: "الأسعار", nav_faq: "الأسئلة الشائعة", nav_weather: "الطقس", nav_nuclear: "دليل الهندسة النووية", lang_label: "اللغة",
+      nav_courses: "الدورات", nav_pricing: "الأسعار", nav_faq: "الأسئلة الشائعة", nav_weather: "الطقس", nav_nuclear: "دليل الهندسة النووية", nav_radiation: "الوقاية من الإشعاع", lang_label: "اللغة",
       school_label: "المدرسة", school_mechanical: "الهندسة الميكانيكية", school_mineral: "هندسة التعدين والمعادن",
       prog_label: "البرنامج", bsc: "مستوى البكالوريوس", msc: "مستوى الماجستير", phd: "مستوى الدكتوراه", exam: "التحضير للاختبارات",
       hero_eyebrow_mechanical: "مدرسة Fazayah للهندسة الميكانيكية",
@@ -112,7 +112,7 @@ window.FAZAYAH = {
     },
 
     ur: {
-      nav_courses: "کورسز", nav_pricing: "قیمتیں", nav_faq: "عمومی سوالات", nav_weather: "موسم", nav_nuclear: "نیوکلیئر گائیڈ", lang_label: "زبان",
+      nav_courses: "کورسز", nav_pricing: "قیمتیں", nav_faq: "عمومی سوالات", nav_weather: "موسم", nav_nuclear: "نیوکلیئر گائیڈ", nav_radiation: "تابکاری سے تحفظ", lang_label: "زبان",
       school_label: "اسکول", school_mechanical: "مکینیکل انجینئرنگ", school_mineral: "معدنی انجینئرنگ",
       prog_label: "پروگرام", bsc: "BSc سطح", msc: "MSc سطح", phd: "PhD سطح", exam: "امتحان کی تیاری",
       hero_eyebrow_mechanical: "Fazayah اسکول برائے مکینیکل انجینئرنگ",
@@ -156,7 +156,7 @@ window.FAZAYAH = {
     },
 
     fr: {
-      nav_courses: "Cours", nav_pricing: "Tarifs", nav_faq: "FAQ", nav_weather: "Météo", nav_nuclear: "Guide nucléaire", lang_label: "Langue",
+      nav_courses: "Cours", nav_pricing: "Tarifs", nav_faq: "FAQ", nav_weather: "Météo", nav_nuclear: "Guide nucléaire", nav_radiation: "Radioprotection", lang_label: "Langue",
       school_label: "École", school_mechanical: "Génie mécanique", school_mineral: "Génie minéral",
       prog_label: "Programme", bsc: "Niveau licence (BSc)", msc: "Niveau master (MSc)", phd: "Niveau doctorat (PhD)", exam: "Préparation aux concours",
       hero_eyebrow_mechanical: "École de génie mécanique Fazayah",
@@ -200,7 +200,7 @@ window.FAZAYAH = {
     },
 
     es: {
-      nav_courses: "Cursos", nav_pricing: "Precios", nav_faq: "Preguntas", nav_weather: "El tiempo", nav_nuclear: "Guía nuclear", lang_label: "Idioma",
+      nav_courses: "Cursos", nav_pricing: "Precios", nav_faq: "Preguntas", nav_weather: "El tiempo", nav_nuclear: "Guía nuclear", nav_radiation: "Protección radiológica", lang_label: "Idioma",
       school_label: "Escuela", school_mechanical: "Ingeniería mecánica", school_mineral: "Ingeniería de minerales",
       prog_label: "Programa", bsc: "Nivel de grado (BSc)", msc: "Nivel de máster (MSc)", phd: "Nivel de doctorado (PhD)", exam: "Preparación de exámenes",
       hero_eyebrow_mechanical: "Escuela de Ingeniería Mecánica Fazayah",

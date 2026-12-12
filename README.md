@@ -25,3 +25,12 @@ To open enrollment, put each plan's payment link in its `checkout` field in `ass
 ## Nuclear engineering guide
 
 `nuclear-engineering-guide.html` is a standalone page: a free advanced nuclear engineering reference guide, marked as a draft for study only. It does not use the course data files.
+
+## Radiation protection academy
+
+`radiation/index.html` is Sievert Academy, a single-file app at `/radiation`: radiation protection lessons at School, BSc, MSc and PhD level, grouped into ten topic sections with a lesson search, dose tools and subscription prices, with the interface in six languages.
+
+- The lessons are in `C` in the script, one list per level; each course has a title `t`, a section code `s` (a to j) and its lessons `l`.
+- The lessons are a study draft and have not been reviewed by a radiation protection specialist; the footer says so.
+- Choosing a plan only records the choice in the browser; no payment is taken.
+- The lesson translate button appears only inside Claude, so on this site lesson text is in English.
